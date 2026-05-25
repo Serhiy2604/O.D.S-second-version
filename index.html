@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Dream School</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+  <!-- Subtle elegant background -->
+  <div class="fixed inset-0 bg-[radial-gradient(#f5e8c7_0.5px,transparent_1px)] [background-size:60px_60px] opacity-30 pointer-events-none"></div>
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-2xl border-b border-amber-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-8 py-10 flex justify-between items-center">
+      <div class="flex items-center gap-6">
+        <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-yellow-600 rounded-2xl flex items-center justify-center text-4xl shadow-inner">
+          🏛️
+        </div>
+        <div>
+          <h1 class="text-5xl font-bold tracking-tighter text-gray-900" style="font-family: 'Playfair Display', serif;">
+            Our Dream School
+          </h1>
+          <p class="text-amber-700 text-sm tracking-widest uppercase font-medium">Excellence Since 2026</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day Selector -->
+    <nav class="max-w-7xl mx-auto px-8 pb-8">
+      <div class="flex flex-wrap justify-center gap-4" id="dayButtons"></div>
+    </nav>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-8 py-16">
+    <!-- Timetable -->
+    <div class="premium-card mb-24" id="timetable">
+      <h2 class="text-5xl font-bold text-center mb-12 text-gray-900 tracking-tight" id="currentDay">Monday</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="scheduleGrid"></div>
+    </div>
+
+    <!-- Descriptions -->
+    <section class="max-w-5xl mx-auto">
+      <h2 class="text-5xl font-bold text-center mb-16 text-gray-900 tracking-tight" style="font-family: 'Playfair Display', serif;">
+        Lesson Descriptions
+      </h2>
+      <div class="space-y-12" id="descriptions"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
